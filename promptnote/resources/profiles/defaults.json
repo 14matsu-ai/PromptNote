@@ -1,0 +1,46 @@
+{
+  "runtimes": [
+    {"id": "a1111", "name": "A1111 Native", "capabilities": ["attention", "bracket_attention", "schedule", "alternating", "break", "extra_network", "a1111_lora"]},
+    {"id": "a1111-dp", "name": "A1111 + Dynamic Prompts", "capabilities": ["attention", "bracket_attention", "schedule", "alternating", "break", "extra_network", "a1111_lora", "choice", "weighted_choice", "multi_choice", "wildcard", "glob", "variable", "template", "wrap", "dp_comment", "sampler"]},
+    {"id": "comfy", "name": "ComfyUI Native", "capabilities": ["attention", "choice", "embedding", "comfy_comment"]},
+    {"id": "impact", "name": "ComfyUI + Impact Pack (Wildcard Encode)", "capabilities": ["attention", "choice", "weighted_choice", "multi_choice", "wildcard", "glob", "embedding", "comfy_comment", "dp_comment", "impact_lora", "break"]},
+    {"id": "comfy-dp", "name": "ComfyUI + Dynamic Prompts", "capabilities": ["attention", "choice", "weighted_choice", "multi_choice", "wildcard", "glob", "variable", "template", "wrap", "embedding", "dp_comment", "sampler"]},
+    {"id": "custom", "name": "Custom", "capabilities": ["attention"]}
+  ],
+  "models": [
+    {
+      "id": "anima-base",
+      "name": "Anima Base",
+      "base_family": "Anima",
+      "tokenizer": "Qwen3",
+      "tag_style": "Lowercase tags with spaces. Tags can be mixed with natural-language captions.",
+      "weight_guidance": "Anima can need stronger weights than SDXL. Example (chibi:2).",
+      "lint_rules": ["ANIMA-COMMA-SPACE", "ANIMA-COMMA-MULTISPACE", "ANIMA-COMMA-PRESPACE", "ANIMA-FULLWIDTH-COMMA", "ANIMA-FULLWIDTH-SPACE", "ANIMA-DOUBLE-COMMA", "ANIMA-UNDERSCORE", "ANIMA-ARTIST-PREFIX", "ANIMA-TAG-ORDER"],
+      "recommended_order": [["quality", "score", "meta", "year", "safety"], ["subject-count"], ["character"], ["series"], ["artist"], ["general"]]
+    },
+    {
+      "id": "anima-aesthetic",
+      "name": "Anima Aesthetic",
+      "base_family": "Anima",
+      "tokenizer": "Qwen3",
+      "tag_style": "Quality tags are optional. Omit score tags in positive and negative prompts.",
+      "weight_guidance": "Anima can need stronger weights than SDXL. Example (chibi:2).",
+      "lint_rules": ["ANIMA-COMMA-SPACE", "ANIMA-COMMA-MULTISPACE", "ANIMA-COMMA-PRESPACE", "ANIMA-FULLWIDTH-COMMA", "ANIMA-FULLWIDTH-SPACE", "ANIMA-DOUBLE-COMMA", "ANIMA-UNDERSCORE", "ANIMA-ARTIST-PREFIX", "ANIMA-TAG-ORDER", "ANIMA-AESTHETIC-SCORE"],
+      "recommended_order": [["quality", "score", "meta", "year", "safety"], ["subject-count"], ["character"], ["series"], ["artist"], ["general"]]
+    },
+    {
+      "id": "anima-turbo",
+      "name": "Anima Turbo",
+      "base_family": "Anima",
+      "tokenizer": "Qwen3",
+      "tag_style": "Lowercase tags with spaces. Tags can be mixed with natural-language captions.",
+      "weight_guidance": "Anima can need stronger weights than SDXL. Example (chibi:2).",
+      "lint_rules": ["ANIMA-COMMA-SPACE", "ANIMA-COMMA-MULTISPACE", "ANIMA-COMMA-PRESPACE", "ANIMA-FULLWIDTH-COMMA", "ANIMA-FULLWIDTH-SPACE", "ANIMA-DOUBLE-COMMA", "ANIMA-UNDERSCORE", "ANIMA-ARTIST-PREFIX", "ANIMA-TAG-ORDER"],
+      "recommended_order": [["quality", "score", "meta", "year", "safety"], ["subject-count"], ["character"], ["series"], ["artist"], ["general"]]
+    },
+    {"id": "sdxl", "name": "SDXL Generic", "base_family": "SDXL", "tokenizer": "CLIP"},
+    {"id": "illustrious", "name": "Illustrious", "base_family": "SDXL", "tokenizer": "CLIP"},
+    {"id": "pony", "name": "Pony", "base_family": "SDXL", "tokenizer": "CLIP"},
+    {"id": "flux", "name": "FLUX", "base_family": "FLUX", "tokenizer": "Other"}
+  ]
+}

@@ -1,0 +1,15 @@
+.venv/
+.uv-cache/
+.python/
+__pycache__/
+.pytest_cache/
+.hypothesis/
+*.egg-info/
+/data/
+/profiles/
+.env
+.env.*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*

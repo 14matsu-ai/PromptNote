@@ -1,0 +1,1 @@
+"""PromptNote desktop application."""

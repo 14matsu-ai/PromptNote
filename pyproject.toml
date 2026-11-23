@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "promptnote"
+version = "0.1.0"
+description = "Local prompt editor and library for image generation"
+requires-python = ">=3.11"
+dependencies = ["PySide6>=6.7,<7"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+yaml = ["PyYAML>=6"]
+
+[project.scripts]
+promptnote = "promptnote.app:main"
+
+[tool.setuptools.packages.find]
+include = ["promptnote*"]
+
+[tool.setuptools.package-data]
+"promptnote" = ["resources/profiles/*.json", "resources/i18n/*.json", "resources/tags/*.gz", "resources/tags/*.txt"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
